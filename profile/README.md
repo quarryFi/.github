@@ -3,7 +3,7 @@
   <h1>QuarryFi</h1>
   <p><strong>R&D evidence, captured where engineering happens.</strong></p>
   <p>Turn active software development into metadata-only evidence for R&D tax-credit documentation.</p>
-  <p><a href="https://quarryfi.com">Website</a> · <a href="mailto:support@quarryfi.com">Support</a></p>
+  <p><a href="https://quarryfi.com">Website</a> · <a href="https://quarryfi.com/learn/r-and-d-tax-credit-documentation">Software R&D evidence checklist</a> · <a href="mailto:support@quarryfi.com">Support</a></p>
 </div>
 
 ## Integrations
